@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+    <defs>
+      <radialGradient id="bgA" cx="28%" cy="16%" r="78%">
+        <stop offset="0" stop-color="#F1C8CD"/>
+        <stop offset="0.44" stop-color="#FFF9F1"/>
+        <stop offset="1" stop-color="#F7EDE2"/>
+      </radialGradient>
+      <radialGradient id="bgB" cx="78%" cy="82%" r="62%">
+        <stop offset="0" stop-color="#EDB28E" stop-opacity=".62"/>
+        <stop offset="1" stop-color="#FFF9F1" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#32251F" flood-opacity=".14"/>
+      </filter>
+    </defs>
+    <rect width="1024" height="1024" rx="246" fill="url(#bgA)"/>
+    <rect width="1024" height="1024" rx="246" fill="url(#bgB)"/>
+    <text x="512" y="650" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="462" font-style="italic" font-weight="400" fill="#32251F" filter="url(#shadow)">N</text>
+  </svg>
