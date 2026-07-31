@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NIYYAH Waitlist</title>
-  <meta name="description" content="Join the NIYYAH waitlist. Understand the Qur'an one ayah at a time through surah context, simple ayah meanings, tafsir, and guided reflection.">
+  <meta name="description" content="Join the NIYYAH waitlist. A calm Qur'an reflection app with verified Arabic, translation, recitation, trusted context when available, journaling, vocabulary, progress, and private circles.">
   <style>
     :root {
       --cream: #fff8ed;
@@ -273,6 +273,10 @@
       gap: 14px;
     }
 
+    .feature-grid.expanded {
+      grid-template-columns: 1fr;
+    }
+
     .feature {
       padding: 20px;
       border-radius: 26px;
@@ -302,6 +306,32 @@
       color: rgba(122,88,80,.74);
       font-size: 15px;
       line-height: 1.55;
+    }
+
+    .launch-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .launch-item {
+      display: grid;
+      gap: 5px;
+      padding: 16px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.42);
+      border: 1px solid rgba(255,255,255,.70);
+    }
+
+    .launch-item strong {
+      font: 700 16px/1.2 ui-serif, Georgia, serif;
+      color: var(--cocoa);
+    }
+
+    .launch-item span {
+      color: rgba(122,88,80,.72);
+      font-size: 14px;
+      line-height: 1.48;
     }
 
     .support {
@@ -384,6 +414,8 @@
       .page { padding-inline: 28px; }
       .hero { grid-template-columns: 1.02fr .82fr; padding-top: 54px; }
       .feature-grid { grid-template-columns: repeat(4, 1fr); }
+      .feature-grid.expanded { grid-template-columns: repeat(3, 1fr); }
+      .launch-list { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 520px) {
@@ -403,7 +435,7 @@
       <div>
         <p class="eyebrow">Waitlist now open</p>
         <h1>Join the NIYYAH Waitlist</h1>
-        <p class="hero-copy">Be among the first to try a calmer Qur'an understanding app for surah context, ayah meanings, tafsir, and guided reflection.</p>
+        <p class="hero-copy">Be among the first to try a calmer Qur'an reflection app with verified Arabic, translation, recitation, trusted context when available, journaling, vocabulary, progress, and private circles.</p>
 
         <div id="waitlist" class="waitlist-card">
           <div class="kit-embed-shell">
@@ -418,12 +450,12 @@
         <div class="phone">
           <article class="app-card">
             <p class="app-title">Surah Overview</p>
-            <p class="body">Learn what each surah is about, why it was revealed, and what it teaches.</p>
+            <p class="body">Learn reviewed surah context, key themes, and revelation notes where they are available.</p>
           </article>
           <article class="app-card">
             <p class="app-title">Ayah Understanding</p>
             <p class="arabic">قُلْ يَـٰٓأَيُّهَا ٱلْكَـٰفِرُونَ</p>
-            <p class="body">Simple meaning, context, and practical lessons for each ayah.</p>
+            <p class="body">Translation, recitation, trusted context when we have it, and space to reflect.</p>
           </article>
           <article class="app-card">
             <p class="app-title">Reflection</p>
@@ -439,10 +471,40 @@
         <h2 id="why-title">Built for understanding, not overwhelm.</h2>
       </div>
       <div class="feature-grid">
-        <article class="feature"><span class="feature-label">01</span><h3>Surah Context</h3><p>Learn why a surah was revealed and what it teaches.</p></article>
-        <article class="feature"><span class="feature-label">02</span><h3>Ayah Understanding</h3><p>Simple explanations for every ayah.</p></article>
-        <article class="feature"><span class="feature-label">03</span><h3>Source Tafsir</h3><p>Read authentic source tafsir when you want to go deeper.</p></article>
+        <article class="feature"><span class="feature-label">01</span><h3>Surah Context</h3><p>Learn trusted themes, context, and revelation notes when we have a reliable source.</p></article>
+        <article class="feature"><span class="feature-label">02</span><h3>Ayah Understanding</h3><p>Read the ayah with translation, recitation, trusted context when available, and reflection.</p></article>
+        <article class="feature"><span class="feature-label">03</span><h3>Source Tafsir</h3><p>Read sourced tafsir only where verified source content has been added.</p></article>
         <article class="feature"><span class="feature-label">04</span><h3>Reflection</h3><p>Turn understanding into personal growth.</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-title">
+      <div class="section-title">
+        <p class="eyebrow">What is being built</p>
+        <h2 id="features-title">A Qur'an companion you can return to daily.</h2>
+        <p class="section-sub">NIYYAH is designed around gentle consistency, private reflection, and learning with people you trust.</p>
+      </div>
+      <div class="feature-grid expanded">
+        <article class="feature"><span class="feature-label">05</span><h3>Verified Recitation</h3><p>Listen to verified reciter audio inside the app. No generic text-to-speech for Qur'an recitation.</p></article>
+        <article class="feature"><span class="feature-label">06</span><h3>Private Journal</h3><p>Save reflections, duas, and notes connected to the ayah you are reading.</p></article>
+        <article class="feature"><span class="feature-label">07</span><h3>Vocabulary</h3><p>Save Qur'anic words and return to them as part of your learning routine.</p></article>
+        <article class="feature"><span class="feature-label">08</span><h3>Gentle Progress</h3><p>Track reading, reflection, and learning rhythm without pressure or shame.</p></article>
+        <article class="feature"><span class="feature-label">09</span><h3>NIYYAH Circles</h3><p>Create or join private study circles with invite codes, check-ins, and shared consistency.</p></article>
+        <article class="feature"><span class="feature-label">10</span><h3>Learning Journeys</h3><p>Follow structured paths and challenges that help you come back one ayah at a time.</p></article>
+      </div>
+    </section>
+
+    <section class="support" aria-labelledby="launch-title">
+      <div>
+        <p class="eyebrow">Launch focus</p>
+        <h2 id="launch-title">What early users will help shape.</h2>
+        <p class="section-sub">The first release is focused on the core learning experience, not noise or social pressure.</p>
+      </div>
+      <div class="launch-list">
+        <div class="launch-item"><strong>Qur'an reading flow</strong><span>Arabic, translation, verified recitation, and reflection in one calm screen.</span></div>
+        <div class="launch-item"><strong>Understanding flow</strong><span>Reviewed context and source tafsir appear only where sourced content exists.</span></div>
+        <div class="launch-item"><strong>Circles</strong><span>Private groups for friends, family, MSA, and classrooms to return together.</span></div>
+        <div class="launch-item"><strong>Feedback</strong><span>Early users will help us polish wording, content coverage, circles, and onboarding before wider launch.</span></div>
       </div>
     </section>
 
@@ -460,14 +522,10 @@
         <p class="section-sub">Contributions are optional and help us continue building calm, beginner-friendly tools for understanding, reflection, and learning.</p>
       </div>
       <div class="support-grid" aria-label="Support options">
-        <a class="support-link" href="https://buy.stripe.com/test_9B6eVf8XobGh7ZNdbMbfO00" target="_blank" rel="noopener">Support $3</a>
-        <a class="support-link" href="https://buy.stripe.com/test_bJe3cx4H88u5cg3fjUbfO01" target="_blank" rel="noopener">Support $5</a>
-        <a class="support-link" href="https://buy.stripe.com/test_3cI9AV6Pg6lXdk76NobfO02" target="_blank" rel="noopener">Support $10</a>
-        <a class="support-link" href="https://buy.stripe.com/test_28E6oJehIfWxcg37RsbfO03" target="_blank" rel="noopener">Support $25</a>
-        <a class="support-link" href="https://buy.stripe.com/test_dRm4gB6Pg39L93Rc7IbfO04" target="_blank" rel="noopener">Support $50</a>
-        <a class="support-link primary-support" href="https://buy.stripe.com/test_8x26oJ4H8dOpdk76NobfO06" target="_blank" rel="noopener">NIYYAH Plus</a>
+        <a class="support-link primary-support" href="#waitlist">Join the waitlist first</a>
+        <a class="support-link" href="#waitlist">Support links coming soon</a>
       </div>
-      <p class="support-note">These are Stripe sandbox links while NIYYAH is in setup. No pressure, no guilt, and the core NIYYAH learning experience stays free.</p>
+      <p class="support-note">Live support links will appear after Stripe activation and final review. No pressure, no guilt, and the core NIYYAH learning experience stays free.</p>
     </section>
 
     <footer>
